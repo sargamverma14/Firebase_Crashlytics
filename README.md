@@ -29,7 +29,6 @@ A single-screen native Android app that demonstrates fatal and non-fatal
 4. Download `google-services.json` into `app/`. It is intentionally not committed.
 5. Enable Crashlytics in the Firebase console.
 6. Sync Gradle, then run the app or `./gradlew assembleDebug`.
-7. Unit tests: `./gradlew testDebugUnitTest`
 
 APK output: `app/build/outputs/apk/debug/app-debug.apk`
 
